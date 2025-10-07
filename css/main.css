@@ -1,0 +1,364 @@
+@import url("https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,200..900;1,200..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Sen:wght@400..800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,200..900;1,200..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Sen:wght@400..800&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Crimson Pro", serif;
+  /* font-family: "Open Sans", sans-serif; */
+}
+html {
+  scroll-behavior: smooth;
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+nav .container {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+nav .logo {
+  border-bottom: 1px solid #000000;
+}
+.hero {
+  width: 100%;
+  background-image: url(../imgs/header.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  padding: 80px 0 200px 0;
+  text-align: center;
+}
+.hero h1 {
+  font-weight: 400;
+  font-size: 64px;
+  line-height: 70px;
+  color: #ffffff;
+  margin-bottom: 40px;
+}
+.hero h1 span {
+  color: #e67136;
+  font-weight: 700;
+}
+.hero button {
+  padding: 10px 50px;
+  font-weight: 600;
+  font-size: 18px;
+  color: #ffffff;
+  background-color: #e67136;
+  border-radius: 15px;
+  border: none;
+  cursor: pointer;
+  box-shadow: -30px 20px 30px 0px #00000093;
+  transition: all 0.25s ease-in-out;
+}
+.hero button:hover {
+  background-color: #e66221;
+}
+/* --------------Main------------------- */
+.sectionOne {
+  background-color: #f5f4f4;
+  padding-bottom: 100px;
+  margin-bottom: 60px;
+}
+.sectionOne .container {
+  display: flex;
+  justify-content: space-between;
+  /* gap: 20px; */
+  text-align: center;
+  padding-top: 20px;
+}
+.sectionOne .sectionInfo {
+  padding-top: 80px;
+}
+.sectionOne .sectionInfo h2 {
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 60px;
+  color: #e67136;
+  margin-bottom: 40px;
+}
+.sectionOne .sectionInfo h3 {
+  font-weight: 500;
+  font-size: 32px;
+  line-height: 20px;
+  color: #000000;
+  margin-bottom: 40px;
+}
+.sectionOne .sectionInfo p {
+  font-weight: 300;
+  font-size: 20px;
+  line-height: 40px;
+  color: #000000;
+  margin-bottom: 45px;
+}
+.sectionOne button {
+  padding: 10px 50px;
+  font-weight: 600;
+  font-size: 18px;
+  color: #ffffff;
+  background-color: #e67136;
+  border-radius: 15px;
+  border: none;
+  cursor: pointer;
+  box-shadow: -30px 20px 30px 0px #00000093;
+  transition: all 0.25s ease-in-out;
+}
+.sectionOne button:hover {
+  background-color: #e66221;
+}
+.sectionOne:nth-child(2) .container {
+  flex-direction: row-reverse;
+}
+/* SectionTwo */
+.sectionTwo {
+  padding-bottom: 100px;
+}
+.sectionTwo .container {
+  text-align: center;
+}
+.sectionTwo h2 {
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 60px;
+  color: #e67136;
+  margin-bottom: 60px;
+}
+.sectionTwo .cards {
+  display: flex;
+  justify-content: space-between;
+}
+.sectionTwo .box h4 {
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 20px;
+  color: #000000;
+  margin: 20px 0;
+}
+.sectionTwo .box p {
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 20px;
+  color: #000000;
+  margin: 20px 0;
+  font-family: "Open Sans", sans-serif;
+}
+/* sectionThree */
+.sectionThree {
+  background-color: #f5f4f4;
+  padding: 40px 0 60px 0;
+}
+.sectionThree .container {
+  text-align: center;
+}
+.sectionThree h1 {
+  font-weight: 400;
+  font-size: 64px;
+  line-height: 60px;
+  color: #000000;
+  margin-bottom: 20px;
+}
+.sectionThree h1 span {
+  font-weight: 700;
+  font-size: 90px;
+  color: #e67136;
+}
+.sectionThree h4 {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 20px;
+  color: #000000;
+  margin-bottom: 15px;
+}
+.sectionThree p {
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 20px;
+  color: #000000;
+  margin-bottom: 40px;
+}
+.sectionThree button {
+  padding: 10px 50px;
+  font-weight: 600;
+  font-size: 18px;
+  color: #ffffff;
+  background-color: #e67136;
+  border-radius: 15px;
+  border: none;
+  cursor: pointer;
+  box-shadow: -30px 20px 30px 0px #00000093;
+  transition: all 0.25s ease-in-out;
+}
+.sectionThree button:hover {
+  background-color: #e66221;
+}
+/* sectionFour */
+.sectionFour {
+  background-color: #f7f7f7;
+  padding: 30px 0 80px 0;
+}
+.sectionFour .container {
+  width: 100%;
+  display: grid;
+  justify-content: center;
+  text-align: center;
+}
+.sectionFour h2 {
+  font-weight: 700;
+  font-size: 48px;
+  color: #e67136;
+  margin-bottom: 80px;
+}
+.sectionFour .cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 65px;
+}
+/* sectionFive */
+.sectionFive {
+  padding: 60px 0;
+}
+.sectionFive .container {
+  display: grid;
+  justify-content: center;
+  text-align: center;
+}
+.sectionFive .container h1 {
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 100%;
+  color: #e67136;
+  margin-bottom: 80px;
+}
+.sectionFive .container .cards {
+  display: flex;
+  justify-content: space-between;
+}
+.sectionFive .container .cards .box {
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 80px;
+}
+.sectionFive .container .cards .imgs {
+  background-color: #506961;
+  margin: 0 auto;
+  padding: 10px 20px;
+  border-radius: 20px;
+}
+.sectionFive .container .cards h4 {
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 20px;
+  color: #000000;
+  margin: 15px 0 25px 0;
+}
+.sectionFive .container .cards p {
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 20px;
+  color: #000000;
+  width: 90%;
+  margin: 0 auto;
+}
+.sectionFive .container .wrap h3 {
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 100%;
+  color: #000000;
+  margin-bottom: 20px;
+}
+.sectionFive button {
+  padding: 10px 50px;
+  font-weight: 600;
+  font-size: 18px;
+  color: #ffffff;
+  background-color: #e67136;
+  border-radius: 15px;
+  border: none;
+  cursor: pointer;
+  box-shadow: -30px 20px 30px 0px #00000093;
+  transition: all 0.25s ease-in-out;
+}
+.sectionFive button:hover {
+  background-color: #e66221;
+}
+/* -------------footer------------- */
+footer {
+  background-color: #506961;
+  padding: 50px 0;
+}
+footer .container {
+  background-color: #fff;
+  border-radius: 40px;
+  padding: 30px 60px;
+  display: grid;
+}
+footer .cardsTop {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 80px;
+  align-items: center;
+}
+footer .cardsTop .contact {
+  display: grid;
+  margin-bottom: 10px;
+}
+footer .cardsTop .contact h4 {
+  font-weight: 700px;
+  font-size: 16px;
+  color: #e67136;
+  margin-bottom: 20px;
+}
+footer .cardsTop .contact span {
+  font-weight: 400px;
+  font-size: 16px;
+  color: #000000;
+  margin-bottom: 14px;
+  cursor: pointer;
+  transition: all .25s ease-in-out;
+  
+}
+footer .cardsTop .contact span:hover{
+    color: #000000b7;
+}
+footer .cardsBottom .wrap {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 90px 0 50px;
+  margin: 20px 0;
+}
+footer .cardsBottom .wrap h3{
+    font-weight: 400;
+    font-size: 24px;
+    color: #000000;
+    text-align: center;
+}
+footer .cardsBottom .wrap .icons{
+    display: flex;
+    gap: 10px;
+}
+footer .cardsBottom .wrap .icons i{
+    cursor: pointer;
+    transition: all .25s ease-in-out;
+}
+footer .cardsBottom .wrap .icons i:hover:nth-child(1){
+    color: #0866FF;
+}
+footer .cardsBottom .wrap .icons i:hover:nth-child(2){
+    color: #FC0860;
+}
+footer .cardsBottom .wrap .icons i:hover:nth-child(3){
+    color: #1C96E8;
+}
+footer .cardsBottom .wrap .icons i:hover:nth-child(4){
+    color: #0073B2;
+}
+footer .container h6{
+    font-weight: 400;
+    font-size: 14px;
+    color: #000000;
+    text-align: center;
+}
